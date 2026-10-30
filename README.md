@@ -13,7 +13,7 @@
 ### Backend - Database
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,supabase,graphql" />
+  <img src="https://skillicons.dev/icons?i=nodejs,mysql,supabase,graphql" />
 </p>
 
 ### Styling
