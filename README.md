@@ -2,12 +2,10 @@
 
 [![Header](https://capsule-render.vercel.app/api?type=waving&color=0:1a0f2e,50:2d1b4e,100:1a0f2e&height=300&section=header&text=Hello,%20I'm%20Verona&fontSize=60&fontColor=f0f0f5&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer)](https://github.com/verona-dev)
 
-## Skills
-
 ### Frontend
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,vue,nuxt,astro,jquery" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,typescript,vue,nuxt,astro,jquery" />
 </p>
 
 ### Backend - Database
@@ -22,22 +20,16 @@
   <img src="https://skillicons.dev/icons?i=tailwind,sass,bootstrap&perline=3" />
 </p>
 
-### CMS - State Management
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=wordpress,pinia" />
-</p>
-
 ### Tools - Workflow
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,figma,postman,npm,webstorm&perline=5" />
+  <img src="https://skillicons.dev/icons?i=git,figma,postman,wordpress,pinia,npm,webstorm" />
 </p>
 
 ### Deployment - Infrastructure
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,cloudflare,netlify,vercel" />
+  <img src="https://skillicons.dev/icons?i=cloudflare,netlify,vercel" />
 </p>
 
 &nbsp;
