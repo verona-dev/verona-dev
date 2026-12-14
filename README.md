@@ -37,7 +37,7 @@
 # Project Showcase
 
 <a href="https://crypto-horizon-app.netlify.app/">
-  <img src="https://res.cloudinary.com/dgcyv1ehi/image/upload/v1761173267/crypto-horizon_-_logo-12_js96kq.png" alt="Crypto Horizon">
+  <img src="https://res.cloudinary.com/dgcyv1ehi/image/upload/v1793876843/crypto-horizon-showcase_yxt6ss.webp" alt="Crypto Horizon">
 </a>
 
 &nbsp;
